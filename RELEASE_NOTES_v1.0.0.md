@@ -7,7 +7,7 @@ This rebuilt v1.0.0 release includes the EV3 Lab Download and Run path fix.
 ## Download
 
 - Installer: `Ev3Emulator-Setup-1.0.0.exe`
-- SHA-256: `994CF7B81814F22A7A308568DC3459BB872A708B9E6BE59CAE8B5B308A883A75`
+- SHA-256: `0F96F4A6BE3DA11298C01FD3FAB0F2E8241AA099DFDF0AE86A104EE8CEA1A2EF`
 - Source for this release: [v1.0.0 tag](https://github.com/handouLegend/Ev3Emulator/tree/v1.0.0)
 
 ## What's included

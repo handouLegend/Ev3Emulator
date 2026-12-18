@@ -638,7 +638,7 @@ DATA8     cComGetHandle(char* pName)
 		if (OK == cMemoryCheckFilename(pName, NULL, NULL, NULL))
 		{
 			sprintf(ComInstance.Files[Result].Name, "%s", (char*)pName);
-			if (0 == strncmp("../prjs", ComInstance.Files[Result].Name, 8))
+			if (strncmp("../prjs", ComInstance.Files[Result].Name, 8))
 			{
 				sprintf(ComInstance.Files[Result].Name, "%s", w_system_replaceWord(ComInstance.Files[Result].Name, "../prjs", "./lms_os/prjs"));
 			}
