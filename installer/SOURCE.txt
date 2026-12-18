@@ -1,0 +1,10 @@
+Ev3Emulator - fork by handouLegend
+
+Upstream project: https://github.com/CrackAndDie/Ev3Emulator
+Fork / corresponding source: https://github.com/handouLegend/Ev3Emulator
+Source for version 1.0.0: https://github.com/handouLegend/Ev3Emulator/tree/v1.0.0
+
+License: GNU General Public License version 2. See LICENSE.txt.
+
+This release is based on Ev3Emulator by CrackAndDie and includes
+fixes and enhancements made in the handouLegend fork.

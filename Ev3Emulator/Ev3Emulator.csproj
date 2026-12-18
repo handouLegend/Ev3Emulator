@@ -1,7 +1,7 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <OutputType>WinExe</OutputType>
-        <TargetFrameworks>net8.0</TargetFrameworks>
+        <TargetFrameworks>net10.0</TargetFrameworks>
         <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
         <LangVersion>latest</LangVersion>
         <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
@@ -9,6 +9,13 @@
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<RuntimeIdentifier>win-x86</RuntimeIdentifier>
 		<ApplicationIcon>Resources\logo.ico</ApplicationIcon>
+        <Version>1.0.0</Version>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+        <InformationalVersion>1.0.0</InformationalVersion>
+        <Product>Ev3Emulator</Product>
+        <Company>handouLegend</Company>
+        <Copyright>GPLv2. Original project by CrackAndDie; fork by handouLegend.</Copyright>
     </PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)' == 'Debug'">
@@ -80,9 +87,6 @@
         <PackageReference Include="log4net" />
 
         <PackageReference Include="Newtonsoft.Json" />
-
-        <PackageReference Include="LibVLCSharp" />
-        <PackageReference Condition="$([MSBuild]::IsOsPlatform('Windows'))" Include="VideoLAN.LibVLC.Windows" />
     </ItemGroup>
 
 	<!--<ItemGroup>

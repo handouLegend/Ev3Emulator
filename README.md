@@ -14,7 +14,7 @@ If you have Visual Studio with .NET tools:
 -  Rebuild and run *Ev3Emulator* project.
 
 If you do not have any tools to compile the app:
-- The app has no releases yet. Sorry :) It will be released in [SoftHub](https://softv.su/resources/Apps/SoftHub/installers/win/softhub_x64.exe).
+- Download the Windows installer from the [handouLegend fork releases page](https://github.com/handouLegend/Ev3Emulator/releases).
 
 ### Clarifications  
 

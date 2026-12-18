@@ -2626,7 +2626,7 @@ int       lmsMain(int argc)
 					Result = STOP;
 				}
 
-				w_system_sleep_ms(2);
+				w_system_sleep_ms(0); // Do not throttle the VM: 200 bytecodes + 2ms sleep capped the emulator at ~100k bytecodes/s.
 			} while (Result == OK);
 
 			w_system_printf("Exiting from mSchedCtrl: %d \n", Result);
