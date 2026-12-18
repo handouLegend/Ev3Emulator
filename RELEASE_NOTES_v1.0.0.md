@@ -2,15 +2,18 @@
 
 Windows x86 release of the **handouLegend** fork of Ev3Emulator.
 
+This rebuilt v1.0.0 release includes the EV3 Lab Download and Run path fix.
+
 ## Download
 
 - Installer: `Ev3Emulator-Setup-1.0.0.exe`
-- SHA-256: `72847DAE26D56F1273D946AA6380DCC9378FC8B7B7AB23CA1B5399188F394BB3`
+- SHA-256: `994CF7B81814F22A7A308568DC3459BB872A708B9E6BE59CAE8B5B308A883A75`
 - Source for this release: [v1.0.0 tag](https://github.com/handouLegend/Ev3Emulator/tree/v1.0.0)
 
 ## What's included
 
 - EV3 Lab program download/run fix: program files are now transferred in binary mode and the written byte count is tracked, so downloaded programs can be run.
+- EV3 Lab Download and Run path fix: EV3 brick paths such as `../prjs/...` are now translated to the emulator's `./lms_os/...` storage, so downloaded programs start instead of failing with an empty program image.
 - Sound playback reworked to use Windows WinMM with WAV, EV3 RSF and tone support. The EV3 sound volume is honored and a master volume can be configured.
 - EV3 VM scheduler fix: removed the 2 ms sleep that limited bytecode execution speed.
 - LCD rendering/UI pipeline improvements for higher frame rates.
