@@ -2,7 +2,7 @@
 ; See installer/README.md for build instructions.
 
 #ifndef MyAppVersion
-  #define MyAppVersion "1.0.1"
+  #define MyAppVersion "1.0.2"
 #endif
 #define MyAppName "Ev3Emulator"
 #define MyAppPublisher "handouLegend"
@@ -50,8 +50,8 @@ SolidCompression=yes
 WizardStyle=modern
 ArchitecturesAllowed=x86compatible
 MinVersion=10.0.17763
-VersionInfoVersion=1.0.1.0
-VersionInfoProductVersion=1.0.1.0
+VersionInfoVersion=1.0.2.0
+VersionInfoProductVersion=1.0.2.0
 VersionInfoTextVersion={#MyAppVersion}
 VersionInfoProductName={#MyAppName}
 VersionInfoCompany={#MyAppPublisher}
