@@ -1146,16 +1146,25 @@ RESULT    cMemoryGetIcon(DATA8* pFolderName, DATA8 Item, DATA32* pImagePointer)
 
 void      cMemoryFilename(PRGID PrgId, char* pName, char* pExt, DATA8 Length, char* pResult)
 {
+	char    RawPath[MAX_FILENAME_SIZE + 16];
+	char    Normalized[MAX_FILENAME_SIZE + 16];
+	const char* pUse;
+
 	if ((pName[0] == '.') || (pName[0] == '/') || (pName[0] == '~') || (pName[0] == '\"'))
 	{ // Path to file
 
-		snprintf(pResult, Length, "%s%s", pName, pExt);
+		snprintf(RawPath, sizeof(RawPath), "%s%s", pName, pExt);
 	}
 	else
 	{ // Local file
 
-		snprintf(pResult, Length, "%s%s%s", (char*)MemoryInstance.PathList[PrgId], pName, pExt);
+		snprintf(RawPath, sizeof(RawPath), "%s%s%s", (char*)MemoryInstance.PathList[PrgId], pName, pExt);
 	}
+
+	// Callers such as FILENAME(EXIST) receive brick-root paths like
+	// "../prjs/..." and use the result directly with the host filesystem.
+	pUse = NormalizeBrickPath(RawPath, Normalized, (int)sizeof(Normalized));
+	snprintf(pResult, Length, "%s", pUse);
 #ifdef DEBUG
 	w_system_printf("Filename = [%s]\n", pResult);
 #endif
